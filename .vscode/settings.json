@@ -1,3 +1,6 @@
 {
-    "python-envs.defaultEnvManager": "ms-python.python:system"
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "editor.acceptSuggestionOnEnter": "off",
+    "claudeCode.openSessionsInActiveGroup": false,
+    "claudeCode.enableNewConversationShortcut": true
 }
