@@ -1,0 +1,11 @@
+[project]
+name = "makemore"
+version = "0.1.0"
+description = "makemore after Andrej Karpathy's Zero to Hero"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "ipykernel",
+    "numpy",
+    "torch",
+]
