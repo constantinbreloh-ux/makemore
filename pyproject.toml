@@ -8,5 +8,6 @@ dependencies = [
     "ipykernel",
     "matplotlib>=3.11.2",
     "numpy",
+    "optuna>=5.1.0",
     "torch",
 ]
