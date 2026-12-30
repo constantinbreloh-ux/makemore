@@ -2,6 +2,7 @@
 after the zero to hero from andreij karpathy
 and extended with my own code see:
 - tokenizer with the MLP
+- layernorm, dropout and optimization to 1.968 on test set with Wavenet
 and shortend a bit in:
 - activations, gradients, batchnorm
 
@@ -11,4 +12,4 @@ The notebooks
 - tokenizer_MLP
 are completly written by me
 
-wavenet i imported the starter code
+wavenet imported the starter code
